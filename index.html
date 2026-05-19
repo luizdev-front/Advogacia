@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra.  | Advocacia Criminal de Alta Complexidade</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display (Titulos) e Inter (Texto) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'legal-dark': '#0F172A',
+                        'legal-gold': '#D4AF37',
+                        'legal-gold-hover': '#B8962E',
+                        'legal-gray': '#F8FAFC',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .hero-gradient {
+            background: linear-gradient(90deg, #0F172A 0%, #0F172A 40%, rgba(15, 23, 42, 0.8) 100%);
+        }
+        
+        .gold-border-gradient {
+            border-image: linear-gradient(to bottom, #D4AF37, transparent) 1;
+        }
+
+        .scroll-header {
+            background-color: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body class="bg-white font-sans text-legal-dark overflow-x-hidden">
+
+    <!-- Header / Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-6 px-8 flex justify-between items-center">
+        <div class="flex flex-col">
+            <span class="font-serif text-2xl font-bold text-legal-gold tracking-widest leading-none">HELENA</span>
+            <span class="text-[10px] tracking-[0.3em] text-white opacity-80 mt-1 uppercase">Cavalcanti Advogados</span>
+        </div>
+        
+        <div class="hidden md:flex space-x-10 text-white text-sm uppercase tracking-widest font-medium">
+            <a href="#inicio" class="hover:text-legal-gold transition-colors">Início</a>
+            <a href="#expertise" class="hover:text-legal-gold transition-colors">Expertise</a>
+            <a href="#sobre" class="hover:text-legal-gold transition-colors">A Doutora</a>
+            <a href="#contato" class="hover:text-legal-gold transition-colors">Contato</a>
+        </div>
+
+        <a href="https://wa.me/5500000000000" class="bg-legal-gold hover:bg-legal-gold-hover text-legal-dark px-6 py-2 rounded-sm font-bold text-xs uppercase tracking-widest transition-all">
+            Falar com Especialista
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="relative h-screen min-h-[700px] flex items-center overflow-hidden bg-legal-dark">
+        <!-- Background Image (A Mulher Advogada) -->
+        <div class="absolute right-0 top-0 w-full md:w-3/4 h-full z-0">
+            <img src="http://googleusercontent.com/image_collection/image_retrieval/18186168747348969536_0" 
+                 alt="Dra. Helena Cavalcanti" 
+                 class="w-full h-full object-cover object-right">
+            <div class="absolute inset-0 hero-gradient md:bg-transparent md:bg-gradient-to-r md:from-legal-dark md:via-legal-dark/80 md:to-transparent"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="container mx-auto px-8 relative z-10">
+            <div class="max-w-2xl">
+                <span class="text-legal-gold font-medium tracking-[0.4em] uppercase text-xs mb-4 block">Defesa Criminal de Elite</span>
+                <h1 class="font-serif text-5xl md:text-7xl text-white mb-6 leading-tight">
+                    Sua liberdade é <br>
+                    <span class="italic text-legal-gold">inestimável.</span>
+                </h1>
+                <p class="text-gray-300 text-lg md:text-xl mb-10 leading-relaxed max-w-lg">
+                    Atuação estratégica em crimes de colarinho branco, extradições e tribunais superiores. Onde a técnica encontra o compromisso absoluto.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contato" class="bg-legal-gold hover:bg-legal-gold-hover text-legal-dark px-10 py-4 text-sm font-bold uppercase tracking-widest transition-all text-center">
+                        Consultoria Estratégica
+                    </a>
+                    <a href="#expertise" class="border border-white/30 text-white hover:bg-white hover:text-legal-dark px-10 py-4 text-sm font-bold uppercase tracking-widest transition-all text-center">
+                        Nossas Áreas
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Authority Bar -->
+    <section class="bg-legal-gray py-12 border-b border-gray-200">
+        <div class="container mx-auto px-8 flex flex-wrap justify-between items-center opacity-60 gap-8">
+            <span class="font-serif text-xl italic font-bold">15+ Anos de Experiência</span>
+            <span class="font-serif text-xl italic font-bold">500+ Casos de Sucesso</span>
+            <span class="font-serif text-xl italic font-bold">Conselheira da OAB</span>
+            <span class="font-serif text-xl italic font-bold">Mestra em Direito Penal</span>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="py-24 px-8 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="font-serif text-4xl md:text-5xl mb-4">Áreas de Especialização</h2>
+                <div class="w-24 h-1 bg-legal-gold mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Card 1 -->
+                <div class="p-10 border border-gray-100 bg-white card-hover transition-all duration-500 group">
+                    <div class="text-legal-gold text-4xl mb-6"><i class="fa-solid fa-vault"></i></div>
+                    <h3 class="font-serif text-2xl mb-4 group-hover:text-legal-gold transition-colors">White Collar Crime</h3>
+                    <p class="text-gray-500 leading-relaxed">Defesa especializada em crimes financeiros, lavagem de dinheiro e evasão de divisas para executivos e empresas.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-10 border border-gray-100 bg-white card-hover transition-all duration-500 group">
+                    <div class="text-legal-gold text-4xl mb-6"><i class="fa-solid fa-gavel"></i></div>
+                    <h3 class="font-serif text-2xl mb-4 group-hover:text-legal-gold transition-colors">Tribunal do Júri</h3>
+                    <p class="text-gray-500 leading-relaxed">Atuação incisiva em crimes dolosos contra a vida, com foco em oratória e convencimento técnico do conselho de sentença.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-10 border border-gray-100 bg-white card-hover transition-all duration-500 group">
+                    <div class="text-legal-gold text-4xl mb-6"><i class="fa-solid fa-building-shield"></i></div>
+                    <h3 class="font-serif text-2xl mb-4 group-hover:text-legal-gold transition-colors">Compliance Criminal</h3>
+                    <p class="text-gray-500 leading-relaxed">Prevenção e gestão de crises jurídicas corporativas, mitigando riscos de investigações e processos criminais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bio Section -->
+    <section id="sobre" class="bg-legal-dark py-24 px-8 relative overflow-hidden">
+        <div class="container mx-auto grid md:grid-cols-2 gap-20 items-center">
+            <div class="relative">
+                <div class="absolute -top-10 -left-10 w-full h-full border-2 border-legal-gold opacity-20"></div>
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/14204556909255700691_0" alt="Balança da Justiça" class="w-full h-full object-cover">
+            </div>
+            <div>
+                <h2 class="font-serif text-4xl md:text-5xl text-white mb-8">Defesa técnica embasada em excelência acadêmica.</h2>
+                <p class="text-gray-400 mb-6 text-lg">A Dra. Helena Cavalcanti é referência nacional em defesas criminais complexas. Com formação pela USP e doutorado na Sorbonne, sua abordagem une o rigor acadêmico com a agressividade necessária nos tribunais.</p>
+                <ul class="text-gray-300 space-y-4 mb-10">
+                    <li class="flex items-center"><i class="fa-solid fa-check text-legal-gold mr-3"></i> Membro da Associação Internacional de Direito Penal</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-legal-gold mr-3"></i> Autora de 3 Best-sellers Jurídicos</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-legal-gold mr-3"></i> Expertise em Tribunais Superiores (STJ e STF)</li>
+                </ul>
+                <button class="text-legal-gold font-bold uppercase tracking-widest text-sm border-b-2 border-legal-gold pb-2 hover:text-white hover:border-white transition-all">Conhecer Trajetória Completa</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 px-8 bg-legal-gray">
+        <div class="container mx-auto max-w-4xl text-center">
+            <i class="fa-solid fa-quote-left text-legal-gold text-6xl mb-10 opacity-20"></i>
+            <p class="font-serif text-3xl md:text-4xl italic text-legal-dark mb-10 leading-relaxed">
+                "No momento mais crítico da minha vida pessoal e profissional, a Dra. Helena não apenas defendeu minha liberdade, mas restaurou minha dignidade com uma estratégia brilhante."
+            </p>
+            <div class="font-bold tracking-widest uppercase text-sm">CEO de Multinacional (Confidencial)</div>
+            <div class="text-gray-400 text-xs mt-1">Caso de Absolvição - Operação Financeira</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-24 px-8 bg-white">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-2 gap-20">
+                <div>
+                    <h2 class="font-serif text-4xl md:text-5xl mb-6">Agende uma análise sigilosa do seu caso.</h2>
+                    <p class="text-gray-500 mb-10 text-lg">O atendimento é personalizado e pautado pelo mais absoluto sigilo profissional. Respostas em até 1 hora para casos urgentes.</p>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-legal-gray flex items-center justify-center text-legal-gold rounded-full mr-4">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xs uppercase tracking-widest text-gray-400">Emergência 24h</h4>
+                                <p class="text-xl">+55 (11) 99999-0000</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-legal-gray flex items-center justify-center text-legal-gold rounded-full mr-4">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xs uppercase tracking-widest text-gray-400">Escritório Central</h4>
+                                <p class="text-xl">Av. Faria Lima, 4500 - Itaim Bibi, SP</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-legal-gray p-10 border-t-4 border-legal-gold shadow-xl">
+                    <form action="#" class="space-y-6">
+                        <div class="grid grid-cols-1 gap-6">
+                            <input type="text" placeholder="Nome Completo" class="w-full bg-white border-b border-gray-300 py-4 px-2 focus:border-legal-gold outline-none transition-all">
+                            <input type="email" placeholder="E-mail Pessoal" class="w-full bg-white border-b border-gray-300 py-4 px-2 focus:border-legal-gold outline-none transition-all">
+                            <input type="tel" placeholder="Telefone / WhatsApp" class="w-full bg-white border-b border-gray-300 py-4 px-2 focus:border-legal-gold outline-none transition-all">
+                            <textarea placeholder="Breve resumo da demanda (Opcional)" rows="4" class="w-full bg-white border-b border-gray-300 py-4 px-2 focus:border-legal-gold outline-none transition-all"></textarea>
+                        </div>
+                        <button class="w-full bg-legal-dark text-white py-5 font-bold uppercase tracking-[0.2em] hover:bg-legal-gold hover:text-legal-dark transition-all">
+                            Enviar Solicitação de Análise
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-legal-dark text-white py-12 px-8 border-t border-white/10 text-center">
+        <div class="mb-8 flex flex-col items-center">
+            <span class="font-serif text-xl font-bold text-legal-gold tracking-widest leading-none">HELENA</span>
+            <span class="text-[8px] tracking-[0.3em] opacity-50 mt-1 uppercase">Cavalcanti Advogados</span>
+        </div>
+        <p class="text-gray-500 text-xs max-w-2xl mx-auto leading-relaxed">
+            Todos os direitos reservados © 2026 Helena Cavalcanti Advocacia Criminal. <br>
+            A divulgação desta página respeita as normas do Código de Ética e Disciplina da OAB.
+        </p>
+    </footer>
+
+    <script>
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 100) {
+                nav.classList.add('scroll-header');
+                nav.classList.remove('py-6');
+                nav.classList.add('py-4');
+            } else {
+                nav.classList.remove('scroll-header');
+                nav.classList.add('py-6');
+                nav.classList.remove('py-4');
+            }
+        });
+    </script>
+</body>
+</html>
